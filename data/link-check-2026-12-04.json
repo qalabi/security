@@ -1,0 +1,870 @@
+[
+ {
+  "id": "zeek",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://zeek.org"
+ },
+ {
+  "id": "zabbix",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.zabbix.com"
+ },
+ {
+  "id": "wireshark",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.wireshark.org"
+ },
+ {
+  "id": "nmap",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://nmap.org"
+ },
+ {
+  "id": "suricata",
+  "http": "000",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://suricata.io"
+ },
+ {
+  "id": "crowdsec",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.crowdsec.net"
+ },
+ {
+  "id": "snort",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.snort.org"
+ },
+ {
+  "id": "keepassxc",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://keepassxc.org"
+ },
+ {
+  "id": "bitwarden",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://bitwarden.com"
+ },
+ {
+  "id": "pfsense",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.pfsense.org"
+ },
+ {
+  "id": "opnsense",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://opnsense.org"
+ },
+ {
+  "id": "masscan",
+  "http": "200",
+  "last_commit": "2026-10-05",
+  "archived": false,
+  "url": "https://github.com/robertdavidgraham/masscan"
+ },
+ {
+  "id": "fail2ban",
+  "http": "200",
+  "last_commit": "2026-12-03",
+  "archived": false,
+  "url": "https://github.com/fail2ban/fail2ban"
+ },
+ {
+  "id": "hashcat",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://hashcat.net/hashcat/"
+ },
+ {
+  "id": "hibp",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://haveibeenpwned.com"
+ },
+ {
+  "id": "vaultwarden",
+  "http": "200",
+  "last_commit": "2026-12-02",
+  "archived": false,
+  "url": "https://github.com/dani-garcia/vaultwarden"
+ },
+ {
+  "id": "aegis",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://getaegis.app"
+ },
+ {
+  "id": "hydra",
+  "http": "200",
+  "last_commit": "2026-11-27",
+  "archived": true,
+  "url": "https://github.com/vanhauser-thc/thc-hydra"
+ },
+ {
+  "id": "cryptomator",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://cryptomator.org"
+ },
+ {
+  "id": "certbot",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://certbot.eff.org"
+ },
+ {
+  "id": "john",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.openwall.com/john/"
+ },
+ {
+  "id": "openvpn",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://openvpn.net/community/"
+ },
+ {
+  "id": "gitleaks",
+  "http": "200",
+  "last_commit": "2026-10-23",
+  "archived": false,
+  "url": "https://github.com/gitleaks/gitleaks"
+ },
+ {
+  "id": "trufflehog",
+  "http": "200",
+  "last_commit": "2026-12-03",
+  "archived": false,
+  "url": "https://github.com/trufflesecurity/trufflehog"
+ },
+ {
+  "id": "veracrypt",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://veracrypt.io"
+ },
+ {
+  "id": "signal",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://signal.org"
+ },
+ {
+  "id": "gnupg",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://gnupg.org"
+ },
+ {
+  "id": "yara",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://virustotal.github.io/yara/"
+ },
+ {
+  "id": "age",
+  "http": "200",
+  "last_commit": "2026-12-01",
+  "archived": false,
+  "url": "https://github.com/FiloSottile/age"
+ },
+ {
+  "id": "osquery",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://osquery.io"
+ },
+ {
+  "id": "sysinternals",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://learn.microsoft.com/sysinternals/"
+ },
+ {
+  "id": "clamav",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.clamav.net"
+ },
+ {
+  "id": "sysmon",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://learn.microsoft.com/sysinternals/downloads/sysmon"
+ },
+ {
+  "id": "wireguard",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.wireguard.com"
+ },
+ {
+  "id": "tor",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.torproject.org"
+ },
+ {
+  "id": "systeminformer",
+  "http": "403",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://systeminformer.sourceforge.io"
+ },
+ {
+  "id": "wazuh",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://wazuh.com"
+ },
+ {
+  "id": "rkhunter",
+  "http": "403",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://rkhunter.sourceforge.net"
+ },
+ {
+  "id": "graylog",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://graylog.org"
+ },
+ {
+  "id": "wazuh-agent",
+  "http": "404",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://wazuh.com/platform/endpoint-security/"
+ },
+ {
+  "id": "securityonion",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://securityonion.net"
+ },
+ {
+  "id": "opensearch",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://opensearch.org"
+ },
+ {
+  "id": "shuffle",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://shuffler.io"
+ },
+ {
+  "id": "ossec",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.ossec.net"
+ },
+ {
+  "id": "zap",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.zaproxy.org"
+ },
+ {
+  "id": "sqlmap",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://sqlmap.org"
+ },
+ {
+  "id": "burp",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://portswigger.net/burp/communitydownload"
+ },
+ {
+  "id": "wapiti",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://wapiti-scanner.github.io"
+ },
+ {
+  "id": "sigma",
+  "http": "200",
+  "last_commit": "2026-12-02",
+  "archived": false,
+  "url": "https://github.com/SigmaHQ/sigma"
+ },
+ {
+  "id": "observatory",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://developer.mozilla.org/en-US/observatory"
+ },
+ {
+  "id": "hayabusa",
+  "http": "200",
+  "last_commit": "2026-12-04",
+  "archived": false,
+  "url": "https://github.com/Yamato-Security/hayabusa"
+ },
+ {
+  "id": "misp",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.misp-project.org"
+ },
+ {
+  "id": "ssllabs",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.ssllabs.com/ssltest/"
+ },
+ {
+  "id": "nikto",
+  "http": "200",
+  "last_commit": "2026-08-15",
+  "archived": false,
+  "url": "https://github.com/sullo/nikto"
+ },
+ {
+  "id": "trivy",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://trivy.dev"
+ },
+ {
+  "id": "semgrep",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://semgrep.dev"
+ },
+ {
+  "id": "ffuf",
+  "http": "200",
+  "last_commit": "2026-09-26",
+  "archived": false,
+  "url": "https://github.com/ffuf/ffuf"
+ },
+ {
+  "id": "gobuster",
+  "http": "200",
+  "last_commit": "2026-01-13",
+  "archived": false,
+  "url": "https://github.com/OJ/gobuster"
+ },
+ {
+  "id": "dependency-check",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://owasp.org/www-project-dependency-check/"
+ },
+ {
+  "id": "autopsy",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.autopsy.com"
+ },
+ {
+  "id": "testssl",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://testssl.sh"
+ },
+ {
+  "id": "nuclei",
+  "http": "200",
+  "last_commit": "2026-12-04",
+  "archived": false,
+  "url": "https://github.com/projectdiscovery/nuclei"
+ },
+ {
+  "id": "openvas",
+  "http": "200",
+  "last_commit": "2026-12-01",
+  "archived": false,
+  "url": "https://github.com/greenbone/openvas-scanner"
+ },
+ {
+  "id": "velociraptor",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://docs.velociraptor.app"
+ },
+ {
+  "id": "osvscanner",
+  "http": "200",
+  "last_commit": "2026-12-04",
+  "archived": false,
+  "url": "https://github.com/google/osv-scanner"
+ },
+ {
+  "id": "grype",
+  "http": "200",
+  "last_commit": "2026-12-02",
+  "archived": false,
+  "url": "https://github.com/anchore/grype"
+ },
+ {
+  "id": "sleuthkit",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.sleuthkit.org"
+ },
+ {
+  "id": "metasploit",
+  "http": "200",
+  "last_commit": "2026-12-03",
+  "archived": false,
+  "url": "https://github.com/rapid7/metasploit-framework"
+ },
+ {
+  "id": "cyberchef",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://gchq.github.io/CyberChef/"
+ },
+ {
+  "id": "remnux",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://remnux.org"
+ },
+ {
+  "id": "exiftool",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://exiftool.org"
+ },
+ {
+  "id": "volatility",
+  "http": "200",
+  "last_commit": "2026-12-03",
+  "archived": false,
+  "url": "https://github.com/volatilityfoundation/volatility3"
+ },
+ {
+  "id": "ghidra",
+  "http": "200",
+  "last_commit": "2026-12-01",
+  "archived": false,
+  "url": "https://github.com/NationalSecurityAgency/ghidra"
+ },
+ {
+  "id": "capev2",
+  "http": "200",
+  "last_commit": "2026-12-02",
+  "archived": false,
+  "url": "https://github.com/kevoreilly/CAPEv2"
+ },
+ {
+  "id": "osintframework",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://osintframework.com"
+ },
+ {
+  "id": "virustotal",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.virustotal.com"
+ },
+ {
+  "id": "binwalk",
+  "http": "200",
+  "last_commit": "2026-08-11",
+  "archived": false,
+  "url": "https://github.com/ReFirmLabs/binwalk"
+ },
+ {
+  "id": "theharvester",
+  "http": "200",
+  "last_commit": "2026-12-04",
+  "archived": false,
+  "url": "https://github.com/laramies/theHarvester"
+ },
+ {
+  "id": "frida",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://frida.re"
+ },
+ {
+  "id": "spiderfoot",
+  "http": "200",
+  "last_commit": "2023-11-05",
+  "archived": false,
+  "url": "https://github.com/smicallef/spiderfoot"
+ },
+ {
+  "id": "recon-ng",
+  "http": "200",
+  "last_commit": "2026-10-05",
+  "archived": false,
+  "url": "https://github.com/lanmaster53/recon-ng"
+ },
+ {
+  "id": "apktool",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://apktool.org"
+ },
+ {
+  "id": "amass",
+  "http": "200",
+  "last_commit": "2026-10-25",
+  "archived": false,
+  "url": "https://github.com/owasp-amass/amass"
+ },
+ {
+  "id": "sherlock",
+  "http": "200",
+  "last_commit": "2026-12-03",
+  "archived": false,
+  "url": "https://github.com/sherlock-project/sherlock"
+ },
+ {
+  "id": "spamassassin",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://spamassassin.apache.org"
+ },
+ {
+  "id": "urlscan",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://urlscan.io"
+ },
+ {
+  "id": "gophish",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://getgophish.com"
+ },
+ {
+  "id": "mobsf",
+  "http": "200",
+  "last_commit": "2026-11-18",
+  "archived": false,
+  "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF"
+ },
+ {
+  "id": "mxtoolbox",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://mxtoolbox.com"
+ },
+ {
+  "id": "objection",
+  "http": "200",
+  "last_commit": "2026-10-27",
+  "archived": false,
+  "url": "https://github.com/sensepost/objection"
+ },
+ {
+  "id": "jadx",
+  "http": "200",
+  "last_commit": "2026-11-25",
+  "archived": false,
+  "url": "https://github.com/skylot/jadx"
+ },
+ {
+  "id": "netguard",
+  "http": "200",
+  "last_commit": "2026-08-01",
+  "archived": false,
+  "url": "https://github.com/M66B/NetGuard"
+ },
+ {
+  "id": "exodus",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://exodus-privacy.eu.org"
+ },
+ {
+  "id": "duplicati",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://duplicati.com"
+ },
+ {
+  "id": "kopia",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://kopia.io"
+ },
+ {
+  "id": "restic",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://restic.net"
+ },
+ {
+  "id": "syncthing",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://syncthing.net"
+ },
+ {
+  "id": "parsedmarc",
+  "http": "200",
+  "last_commit": "2026-11-30",
+  "archived": false,
+  "url": "https://github.com/domainaware/parsedmarc"
+ },
+ {
+  "id": "urbackup",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.urbackup.org"
+ },
+ {
+  "id": "borg",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.borgbackup.org"
+ },
+ {
+  "id": "rspamd",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://rspamd.com"
+ },
+ {
+  "id": "cisbenchmarks",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.cisecurity.org/cis-benchmarks"
+ },
+ {
+  "id": "rclone",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://rclone.org"
+ },
+ {
+  "id": "hardeningkitty",
+  "http": "200",
+  "last_commit": "2026-07-21",
+  "archived": false,
+  "url": "https://github.com/scipag/HardeningKitty"
+ },
+ {
+  "id": "clonezilla",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://clonezilla.org"
+ },
+ {
+  "id": "openscap",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.open-scap.org"
+ },
+ {
+  "id": "lynis",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://cisofy.com/lynis/"
+ },
+ {
+  "id": "ublock",
+  "http": "200",
+  "last_commit": "2026-12-03",
+  "archived": false,
+  "url": "https://github.com/gorhill/uBlock"
+ },
+ {
+  "id": "devsec",
+  "http": "200",
+  "last_commit": "2026-12-03",
+  "archived": false,
+  "url": "https://github.com/dev-sec/ansible-collection-hardening"
+ },
+ {
+  "id": "nistcsf",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.nist.gov/cyberframework"
+ },
+ {
+  "id": "prowler",
+  "http": "200",
+  "last_commit": "2026-12-03",
+  "archived": false,
+  "url": "https://github.com/prowler-cloud/prowler"
+ },
+ {
+  "id": "attack",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://attack.mitre.org"
+ },
+ {
+  "id": "owasptop10",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://owasp.org/www-project-top-ten/"
+ },
+ {
+  "id": "juiceshop",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://owasp.org/www-project-juice-shop/"
+ },
+ {
+  "id": "overthewire",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://overthewire.org/wargames/"
+ },
+ {
+  "id": "scoutsuite",
+  "http": "200",
+  "last_commit": "2024-05-10",
+  "archived": false,
+  "url": "https://github.com/nccgroup/ScoutSuite"
+ },
+ {
+  "id": "picoctf",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://picoctf.org"
+ },
+ {
+  "id": "tryhackme",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://tryhackme.com"
+ },
+ {
+  "id": "wsa",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://portswigger.net/web-security"
+ },
+ {
+  "id": "dockerbench",
+  "http": "200",
+  "last_commit": "2026-06-04",
+  "archived": false,
+  "url": "https://github.com/docker/docker-bench-security"
+ },
+ {
+  "id": "kubebench",
+  "http": "200",
+  "last_commit": "2026-11-30",
+  "archived": false,
+  "url": "https://github.com/aquasecurity/kube-bench"
+ },
+ {
+  "id": "dvwa",
+  "http": "200",
+  "last_commit": "2026-11-17",
+  "archived": false,
+  "url": "https://github.com/digininja/DVWA"
+ },
+ {
+  "id": "kali",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://www.kali.org"
+ },
+ {
+  "id": "cyberdefenders",
+  "http": "200",
+  "last_commit": "",
+  "archived": false,
+  "url": "https://cyberdefenders.org"
+ }
+]
