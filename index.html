@@ -3,43 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>دليل أدوات الأمن السيبراني المجانية ومفتوحة المصدر</title>
-<meta name="description" content="دليل عربي لأدوات الأمن المجانية ومفتوحة المصدر مرتبة حسب المهمة، مع الرابط الرسمي لكل أداة وما تناسبه ومستوى صعوبتها.">
+<title>منظومة الأمان خطوة بخطوة</title>
+<meta name="description" content="تسع مراحل لحماية مؤسسة صغيرة، كل مرحلة بضوابطها وأدواتها المجانية الحقيقية، مع تقييم يخرج تقريراً.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2a2e'/%3E%3Cpath d='M16 5l9 3v7c0 6-4 10-9 12-5-2-9-6-9-12V8z' fill='%2335c9b0'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#results">انتقل إلى النتائج</a>
-<header class="top">
-  <div class="wrap">
-    <h1>دليل أدوات الأمن المجانية</h1>
-    <p class="lead">أي أداة مجانية أو مفتوحة المصدر تناسب أي مهمة أمنية؟ اختر المهمة ومنصتك ومستواك، وستجد الرابط الرسمي لكل أداة.</p>
-  </div>
-</header>
-<main class="wrap">
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<nav class="nav" aria-label="التنقل الرئيسي"><div class="wrap"><a href="index.html" aria-current="page">المنظومة</a><a href="assess.html">التقييم والتقرير</a><a href="tools.html">مكتبة الأدوات</a></div></nav>
+<header class="top"><div class="wrap">
+  <h1>منظومة الأمان خطوة بخطوة</h1>
+  <p class="lead">تسع مراحل ترتّب بها حماية مؤسستك، مأخوذة من الطريقة التي يعمل بها قطاع الأمن السيبراني: حوكمة، جرد، هوية، حماية، بيانات، ثغرات، مراقبة، استجابة، وعي. لكل مرحلة ضوابطها وأدواتها المجانية الحقيقية.</p>
+  <p class="cta"><a class="btn" href="assess.html">ابدأ التقييم واحصل على تقرير</a> <a class="btn alt" href="tools.html">مكتبة الأدوات</a></p>
+</div></header>
+<main class="wrap" id="main">
   <section class="notes" aria-label="تنبيهات مهمة">
-    <div class="note"><strong>الأدوات المجانية لا تغني عن فريق أمن.</strong> الأداة تكشف أو تحمي جزءاً من المشكلة فقط. تحتاج مع الأداة إلى إعداد صحيح وتحديث مستمر وشخص يقرأ نتائجها ويتصرف.</div>
-    <div class="note warn"><strong>لا تشغّل أدوات الفحص على أنظمة لا تملكها.</strong> فحص شبكة أو موقع بدون إذن كتابي من مالكه قد يخالف القانون. جرّب على جهازك أو على بيئات التدريب المخصصة فقط.</div>
-    <p class="small">كل رابط هنا يشير إلى الموقع الرسمي أو المستودع الرسمي للأداة، وقد فُحص وقت إعداد الدليل. الدليل لا يتضمن إعلانات ولا روابط تسويقية. حالة الصيانة تُعرض فقط للأدوات المستضافة على GitHub، وتُحسب من تاريخ آخر تعديل في المستودع.</p>
+    <div class="note"><strong>هذه منظومة إرشادية وليست خدمة أمنية.</strong> الأدوات المجانية والتقييم الذاتي لا يغنيان عن فريق أمن أو مستشار. الموقع لا يمنح أي شهادة أو اعتماد.</div>
+    <div class="note warn"><strong>لا تشغّل أدوات الفحص على أنظمة لا تملكها.</strong> الفحص دون إذن كتابي من المالك قد يخالف القانون.</div>
   </section>
-
-  <section class="filters" aria-label="التصفية">
-    <div class="searchrow">
-      <label for="q" class="sr">ابحث عن أداة</label>
-      <input id="q" type="search" placeholder="ابحث بالاسم أو الوصف أو المهمة" autocomplete="off">
-      <button type="button" id="reset" class="reset">مسح التصفية</button>
-    </div>
-    <fieldset><legend>المهمة</legend><div class="chips" id="f-cat"></div></fieldset>
-    <fieldset><legend>المنصة</legend><div class="chips" id="f-plat"></div></fieldset>
-    <fieldset><legend>الصعوبة</legend><div class="chips" id="f-level"></div></fieldset>
-    <fieldset><legend>الترخيص</legend><div class="chips" id="f-lic"></div></fieldset>
+  <section aria-labelledby="how"><h2 id="how" class="h2">كيف تستخدمها</h2>
+    <ol class="steps"><li><strong>قيّم.</strong> أجب عن 27 سؤالاً بنعم أو جزئياً أو لا.</li><li><strong>رتّب.</strong> يخرج لك تقرير بالدرجة لكل مرحلة وخطة 30 و60 و90 يوماً.</li><li><strong>نفّذ.</strong> اختر من المكتبة أداة مجانية مناسبة لكل فجوة، أو سلّم التقرير لمستشار ليكمل منه.</li></ol>
   </section>
-
-  <p id="count" class="count" role="status" aria-live="polite"></p>
-  <div id="results"></div>
-  <p id="err" class="empty" hidden>تعذر تحميل بيانات الأدوات. افتح الصفحة من خادم ويب وليس من ملف محلي.</p>
+  <section aria-labelledby="st"><h2 id="st" class="h2">المراحل التسع</h2><div id="stages"></div><p id="err" class="empty" hidden>تعذر تحميل البيانات. افتح الصفحة من خادم ويب.</p></section>
 </main>
-<footer class="foot"><div class="wrap">دليل مرجعي فقط. تأكد من ترخيص كل أداة وشروط استخدامها قبل الاعتماد عليها.</div></footer>
-<script src="app.js"></script>
+<footer class="foot"><div class="wrap">الدليل مرجعي. تحقق من ترخيص كل أداة وشروطها قبل الاعتماد عليها.</div></footer>
+<script src="system.js"></script>
 </body>
 </html>
