@@ -1,0 +1,2091 @@
+[
+ {
+  "id": "nmap",
+  "cat": "net",
+  "name": "Nmap",
+  "url": "https://nmap.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يكتشف الأجهزة والمنافذ المفتوحة والخدمات على شبكة تملكها.",
+  "who": "مدير شبكة، مختبر اختراق",
+  "best": "أشهر أداة لمسح الشبكات ومعرفة ما يعمل عليها",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "wireshark",
+  "cat": "net",
+  "name": "Wireshark",
+  "url": "https://www.wireshark.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "b",
+  "desc": "يلتقط حزم الشبكة ويعرضها بالتفصيل لفهم ما يجري على الخط.",
+  "who": "فني شبكات، محلل أمن",
+  "best": "أفضل واجهة رسومية لتحليل حركة الشبكة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "zeek",
+  "cat": "net",
+  "name": "Zeek",
+  "url": "https://zeek.org",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "يراقب حركة الشبكة ويحوّلها إلى سجلات منظمة عن كل اتصال.",
+  "who": "فريق أمن، مراقبة شبكات كبيرة",
+  "best": "سجلات غنية عن الشبكة للتحقيق والصيد",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "suricata",
+  "cat": "net",
+  "name": "Suricata",
+  "url": "https://suricata.io",
+  "lic": "oss",
+  "plat": [
+   "l",
+   "m"
+  ],
+  "level": "s",
+  "desc": "نظام كشف ومنع التسلل يطابق حركة الشبكة مع قواعد هجمات معروفة.",
+  "who": "فريق أمن الشبكات",
+  "best": "كشف التسلل بسرعة عالية ودعم متعدد الخيوط",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "snort",
+  "cat": "net",
+  "name": "Snort",
+  "url": "https://www.snort.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l"
+  ],
+  "level": "s",
+  "desc": "نظام كشف تسلل قديم وواسع الانتشار يعتمد على القواعد.",
+  "who": "مدير شبكة، طالب أمن",
+  "best": "قواعد جاهزة ومجتمع كبير",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "zabbix",
+  "cat": "net",
+  "name": "Zabbix",
+  "url": "https://www.zabbix.com",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "يراقب الخوادم والشبكات ويرسل تنبيهات عند الأعطال.",
+  "who": "مدير أنظمة",
+  "best": "مراقبة شاملة للبنية التحتية بتنبيهات",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "masscan",
+  "cat": "net",
+  "name": "Masscan",
+  "url": "https://github.com/robertdavidgraham/masscan",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "ماسح منافذ شديد السرعة يفحص نطاقات عناوين ضخمة.",
+  "who": "مختبر اختراق",
+  "best": "مسح نطاقات كبيرة بسرعة",
+  "status": "active",
+  "updated": "2026-10-05"
+ },
+ {
+  "id": "opnsense",
+  "cat": "net",
+  "name": "OPNsense",
+  "url": "https://opnsense.org",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "نظام جدار ناري وموجّه كامل بواجهة ويب يعمل على جهاز مخصص.",
+  "who": "شركة صغيرة، مختبر منزلي",
+  "best": "جدار ناري حديث بتحديثات منتظمة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "pfsense",
+  "cat": "net",
+  "name": "pfSense CE",
+  "url": "https://www.pfsense.org",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "نظام جدار ناري وموجّه مبني على FreeBSD بنسخة مجتمعية مجانية.",
+  "who": "شركة صغيرة، مختبر منزلي",
+  "best": "جدار ناري ومعها VPN وفلترة على عتاد عادي",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "fail2ban",
+  "cat": "net",
+  "name": "Fail2Ban",
+  "url": "https://github.com/fail2ban/fail2ban",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "t",
+  "desc": "يقرأ سجلات الخادم ويحظر عناوين تحاول تخمين كلمات المرور.",
+  "who": "مدير خادم لينكس",
+  "best": "حماية SSH وخدمات الويب من التخمين",
+  "status": "active",
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "crowdsec",
+  "cat": "net",
+  "name": "CrowdSec",
+  "url": "https://www.crowdsec.net",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l"
+  ],
+  "level": "t",
+  "desc": "يكشف السلوك المشبوه في السجلات ويحظره ويشارك قوائم الحظر مع المجتمع.",
+  "who": "مدير خادم",
+  "best": "بديل حديث لـ Fail2Ban بقوائم سمعة مشتركة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "bitwarden",
+  "cat": "pass",
+  "name": "Bitwarden",
+  "url": "https://bitwarden.com",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m",
+   "a"
+  ],
+  "level": "b",
+  "desc": "مدير كلمات مرور بتطبيقات وإضافات متصفح، وخادمه مفتوح المصدر.",
+  "who": "أي مستخدم",
+  "best": "أفضل خيار مجاني سهل لمدير كلمات المرور",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "keepassxc",
+  "cat": "pass",
+  "name": "KeePassXC",
+  "url": "https://keepassxc.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "b",
+  "desc": "مدير كلمات مرور يخزن الملف على جهازك فقط دون حساب سحابي.",
+  "who": "مستخدم يريد تحكماً كاملاً",
+  "best": "قاعدة كلمات مرور محلية مشفرة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "vaultwarden",
+  "cat": "pass",
+  "name": "Vaultwarden",
+  "url": "https://github.com/dani-garcia/vaultwarden",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "خادم خفيف متوافق مع تطبيقات Bitwarden لتستضيفه بنفسك.",
+  "who": "من يملك خادماً منزلياً",
+  "best": "استضافة ذاتية لمدير كلمات المرور",
+  "status": "active",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "aegis",
+  "cat": "pass",
+  "name": "Aegis Authenticator",
+  "url": "https://getaegis.app",
+  "lic": "oss",
+  "plat": [
+   "a"
+  ],
+  "level": "b",
+  "desc": "تطبيق أندرويد لرموز التحقق بخطوتين مع نسخ احتياطي مشفر.",
+  "who": "مستخدم أندرويد",
+  "best": "بديل مفتوح لتطبيقات المصادقة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "hashcat",
+  "cat": "pass",
+  "name": "Hashcat",
+  "url": "https://hashcat.net/hashcat/",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يكسر تجزئات كلمات المرور بسرعة باستخدام كرت الشاشة، لاختبار قوة كلمات المرور.",
+  "who": "مختبر اختراق",
+  "best": "أسرع أداة لاختبار قوة التجزئات",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "john",
+  "cat": "pass",
+  "name": "John the Ripper",
+  "url": "https://www.openwall.com/john/",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يختبر قوة كلمات المرور ويدعم عشرات صيغ التجزئة.",
+  "who": "مختبر اختراق",
+  "best": "مرونة في الصيغ والقواميس",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "hydra",
+  "cat": "pass",
+  "name": "THC Hydra",
+  "url": "https://github.com/vanhauser-thc/thc-hydra",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يجرّب كلمات مرور على خدمات الشبكة لاختبار ضعفها على أنظمتك.",
+  "who": "مختبر اختراق",
+  "best": "اختبار تخمين الدخول على بروتوكولات كثيرة",
+  "status": "archived",
+  "updated": "2026-11-27"
+ },
+ {
+  "id": "gitleaks",
+  "cat": "pass",
+  "name": "Gitleaks",
+  "url": "https://github.com/gitleaks/gitleaks",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يفحص مستودعات الكود بحثاً عن مفاتيح وكلمات مرور تسربت فيها.",
+  "who": "مطور",
+  "best": "منع تسريب الأسرار في Git",
+  "status": "active",
+  "updated": "2026-10-23"
+ },
+ {
+  "id": "trufflehog",
+  "cat": "pass",
+  "name": "TruffleHog",
+  "url": "https://github.com/trufflesecurity/trufflehog",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يبحث عن الأسرار في Git والملفات ويتحقق إن كان المفتاح ما زال يعمل.",
+  "who": "مطور، فريق أمن",
+  "best": "تمييز الأسرار الصالحة من الميتة",
+  "status": "active",
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "hibp",
+  "cat": "pass",
+  "name": "Have I Been Pwned",
+  "url": "https://haveibeenpwned.com",
+  "lic": "free",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "يخبرك إن ظهر بريدك أو كلمة مرورك في تسريبات بيانات معروفة.",
+  "who": "أي مستخدم",
+  "best": "فحص سريع لتسريب حساباتك",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "veracrypt",
+  "cat": "enc",
+  "name": "VeraCrypt",
+  "url": "https://veracrypt.io",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "b",
+  "desc": "يشفر الأقراص والحاويات والأقراص الخارجية بكلمة مرور.",
+  "who": "أي مستخدم",
+  "best": "تشفير الأقراص الكامل مجاناً",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "gnupg",
+  "cat": "enc",
+  "name": "GnuPG",
+  "url": "https://gnupg.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يشفر الملفات والرسائل ويوقعها بمفاتيح عامة وخاصة.",
+  "who": "مطور، مستخدم متقدم",
+  "best": "معيار OpenPGP للتشفير والتوقيع",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "age",
+  "cat": "enc",
+  "name": "age",
+  "url": "https://github.com/FiloSottile/age",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "أداة بسيطة لتشفير الملفات بسطر أوامر قصير.",
+  "who": "مطور",
+  "best": "تشفير ملفات بسيط بلا إعدادات معقدة",
+  "status": "active",
+  "updated": "2026-12-01"
+ },
+ {
+  "id": "cryptomator",
+  "cat": "enc",
+  "name": "Cryptomator",
+  "url": "https://cryptomator.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m",
+   "a"
+  ],
+  "level": "b",
+  "desc": "يشفر ملفاتك قبل رفعها على Google Drive أو Dropbox.",
+  "who": "مستخدم التخزين السحابي",
+  "best": "تشفير سحابي بسيط ملفاً بملف",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "certbot",
+  "cat": "enc",
+  "name": "Certbot / Let's Encrypt",
+  "url": "https://certbot.eff.org",
+  "lic": "free",
+  "plat": [
+   "l"
+  ],
+  "level": "t",
+  "desc": "يصدر شهادات HTTPS مجانية ويجددها تلقائياً.",
+  "who": "مدير موقع",
+  "best": "أسهل طريق لـ HTTPS مجاني",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "wireguard",
+  "cat": "enc",
+  "name": "WireGuard",
+  "url": "https://www.wireguard.com",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m",
+   "a"
+  ],
+  "level": "t",
+  "desc": "بروتوكول VPN حديث وسريع وشيفرته قصيرة وسهلة المراجعة.",
+  "who": "مدير شبكة، مستخدم متقدم",
+  "best": "VPN سريع وبسيط الإعداد",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "openvpn",
+  "cat": "enc",
+  "name": "OpenVPN Community",
+  "url": "https://openvpn.net/community/",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m",
+   "a"
+  ],
+  "level": "t",
+  "desc": "خادم وعميل VPN ناضج ومدعوم على نطاق واسع.",
+  "who": "مدير شبكة",
+  "best": "توافق واسع مع الأنظمة والأجهزة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "tor",
+  "cat": "enc",
+  "name": "Tor Browser",
+  "url": "https://www.torproject.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m",
+   "a"
+  ],
+  "level": "b",
+  "desc": "متصفح يمرر اتصالك عبر شبكة Tor لإخفاء موقعك عن المواقع.",
+  "who": "صحفي، ناشط، أي مستخدم",
+  "best": "خصوصية التصفح وتجاوز الحجب",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "signal",
+  "cat": "enc",
+  "name": "Signal",
+  "url": "https://signal.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m",
+   "a"
+  ],
+  "level": "b",
+  "desc": "تطبيق مراسلة بتشفير طرفي لطرفي وكود مفتوح.",
+  "who": "أي مستخدم",
+  "best": "مراسلة مشفرة بأقل بيانات ممكنة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "clamav",
+  "cat": "endpoint",
+  "name": "ClamAV",
+  "url": "https://www.clamav.net",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "مضاد فيروسات مفتوح يفحص الملفات والبريد وخوادم الملفات.",
+  "who": "مدير خادم",
+  "best": "فحص ملفات الخوادم والبريد",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "ossec",
+  "cat": "endpoint",
+  "name": "OSSEC",
+  "url": "https://www.ossec.net",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l"
+  ],
+  "level": "s",
+  "desc": "نظام كشف تسلل على الجهاز يراقب سلامة الملفات والسجلات.",
+  "who": "مدير أنظمة",
+  "best": "مراقبة سلامة الملفات على الخادم",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "yara",
+  "cat": "endpoint",
+  "name": "YARA",
+  "url": "https://virustotal.github.io/yara/",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يكتب قواعد تصف البرمجيات الخبيثة ثم يبحث بها في الملفات.",
+  "who": "محلل برمجيات خبيثة",
+  "best": "لغة قواعد معيارية لصيد البرمجيات الخبيثة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "osquery",
+  "cat": "endpoint",
+  "name": "osquery",
+  "url": "https://osquery.io",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يسمح بالاستعلام عن حالة الجهاز بلغة SQL، كالعمليات والمنافذ.",
+  "who": "فريق أمن",
+  "best": "رؤية موحدة لأجهزة كثيرة بالاستعلام",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "sysinternals",
+  "cat": "endpoint",
+  "name": "Sysinternals Suite",
+  "url": "https://learn.microsoft.com/sysinternals/",
+  "lic": "free",
+  "plat": [
+   "w"
+  ],
+  "level": "t",
+  "desc": "حزمة أدوات مجانية من مايكروسوفت لفحص العمليات والتشغيل التلقائي على ويندوز. ليست مفتوحة المصدر.",
+  "who": "مدير ويندوز",
+  "best": "Autoruns وProcess Explorer لكشف ما يعمل",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "sysmon",
+  "cat": "endpoint",
+  "name": "Sysmon",
+  "url": "https://learn.microsoft.com/sysinternals/downloads/sysmon",
+  "lic": "free",
+  "plat": [
+   "w"
+  ],
+  "level": "s",
+  "desc": "خدمة تسجل تفاصيل العمليات والاتصالات على ويندوز لأغراض الكشف. ليست مفتوحة المصدر.",
+  "who": "فريق أمن",
+  "best": "تسجيل ممتاز لسلوك ويندوز",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "systeminformer",
+  "cat": "endpoint",
+  "name": "System Informer",
+  "url": "https://github.com/winsiderss/systeminformer",
+  "lic": "oss",
+  "plat": [
+   "w"
+  ],
+  "level": "b",
+  "desc": "مدير مهام متقدم يعرض العمليات والاتصالات ويكشف المشبوه منها.",
+  "who": "مستخدم ويندوز متقدم",
+  "best": "بديل أقوى لمدير المهام",
+  "status": "active",
+  "updated": "2026-12-04"
+ },
+ {
+  "id": "wazuh",
+  "cat": "siem",
+  "name": "Wazuh",
+  "url": "https://wazuh.com",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "منصة SIEM وXDR مفتوحة لجمع السجلات وكشف التهديدات والامتثال.",
+  "who": "فريق أمن",
+  "best": "أكمل منصة SIEM مجانية",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "securityonion",
+  "cat": "siem",
+  "name": "Security Onion",
+  "url": "https://securityonion.net",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "توزيعة جاهزة تجمع Suricata وZeek وإدارة التنبيهات للصيد والمراقبة.",
+  "who": "فريق أمن",
+  "best": "مركز مراقبة كامل بتثبيت واحد",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "graylog",
+  "cat": "siem",
+  "name": "Graylog Open",
+  "url": "https://graylog.org",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "يجمع السجلات من الخوادم ويفهرسها ويبحث فيها.",
+  "who": "مدير أنظمة",
+  "best": "إدارة سجلات مركزية",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "opensearch",
+  "cat": "siem",
+  "name": "OpenSearch",
+  "url": "https://opensearch.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l"
+  ],
+  "level": "s",
+  "desc": "محرك بحث وتحليل مفتوح يستخدم أساساً لتخزين السجلات والبحث فيها.",
+  "who": "مهندس سجلات",
+  "best": "قاعدة سجلات قابلة للتوسع",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "sigma",
+  "cat": "siem",
+  "name": "Sigma Rules",
+  "url": "https://github.com/SigmaHQ/sigma",
+  "lic": "oss",
+  "plat": [
+   "w"
+  ],
+  "level": "t",
+  "desc": "قواعد كشف مكتوبة بصيغة موحدة تُحوَّل إلى أي نظام SIEM.",
+  "who": "محلل أمن",
+  "best": "مكتبة قواعد كشف مجانية مشتركة",
+  "status": "active",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hayabusa",
+  "cat": "siem",
+  "name": "Hayabusa",
+  "url": "https://github.com/Yamato-Security/hayabusa",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يحلل سجلات أحداث ويندوز ويرسم جدولاً زمنياً للأحداث المريبة.",
+  "who": "محقق أمن",
+  "best": "فحص سجلات ويندوز بقواعد Sigma بسرعة",
+  "status": "active",
+  "updated": "2026-12-04"
+ },
+ {
+  "id": "misp",
+  "cat": "siem",
+  "name": "MISP",
+  "url": "https://www.misp-project.org",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "منصة لتخزين ومشاركة مؤشرات التهديد بين الفرق.",
+  "who": "فريق استخبارات تهديد",
+  "best": "مشاركة مؤشرات الاختراق",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "shuffle",
+  "cat": "siem",
+  "name": "Shuffle",
+  "url": "https://shuffler.io",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l"
+  ],
+  "level": "s",
+  "desc": "أتمتة مهام الأمن بسير عمل مرئي بين الأدوات.",
+  "who": "فريق أمن",
+  "best": "أتمتة الاستجابة للتنبيهات",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "zap",
+  "cat": "web",
+  "name": "OWASP ZAP",
+  "url": "https://www.zaproxy.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "b",
+  "desc": "ماسح ثغرات تطبيقات ويب مجاني ببروكسي وواجهة رسومية.",
+  "who": "مطور ويب، مختبر",
+  "best": "أفضل بداية مجانية لاختبار الويب",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "burp",
+  "cat": "web",
+  "name": "Burp Suite Community",
+  "url": "https://portswigger.net/burp/communitydownload",
+  "lic": "free",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "b",
+  "desc": "بروكسي لاعتراض وتعديل طلبات الويب يدوياً. مجاني لكنه ليس مفتوح المصدر وبعض ميزاته للنسخة المدفوعة.",
+  "who": "مختبر اختراق ويب",
+  "best": "المعيار في الاختبار اليدوي للويب",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "sqlmap",
+  "cat": "web",
+  "name": "sqlmap",
+  "url": "https://sqlmap.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يكتشف ثغرات حقن SQL ويستغلها آلياً في مواقعك لاختبارها.",
+  "who": "مختبر اختراق",
+  "best": "أتمتة اختبار حقن SQL",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "nikto",
+  "cat": "web",
+  "name": "Nikto",
+  "url": "https://github.com/sullo/nikto",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "ماسح بسيط يبحث عن إعدادات خطرة وملفات قديمة على خادم ويب.",
+  "who": "مدير موقع",
+  "best": "فحص سريع لإعدادات الخادم",
+  "status": "active",
+  "updated": "2026-08-15"
+ },
+ {
+  "id": "ffuf",
+  "cat": "web",
+  "name": "ffuf",
+  "url": "https://github.com/ffuf/ffuf",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يخمّن مسارات ومعاملات مخفية في المواقع بسرعة.",
+  "who": "مختبر اختراق ويب",
+  "best": "اكتشاف المسارات المخفية",
+  "status": "active",
+  "updated": "2026-09-26"
+ },
+ {
+  "id": "gobuster",
+  "cat": "web",
+  "name": "Gobuster",
+  "url": "https://github.com/OJ/gobuster",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يخمّن المجلدات والنطاقات الفرعية على الموقع.",
+  "who": "مختبر اختراق",
+  "best": "اكتشاف المحتوى المخفي",
+  "status": "active",
+  "updated": "2026-01-13"
+ },
+ {
+  "id": "wapiti",
+  "cat": "web",
+  "name": "Wapiti",
+  "url": "https://wapiti-scanner.github.io",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يفحص صفحات الموقع الخارجية بحثاً عن حقن وXSS وغيرها دون الاطلاع على الكود.",
+  "who": "مطور ويب",
+  "best": "فحص الصندوق الأسود بسطر أوامر",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "testssl",
+  "cat": "web",
+  "name": "testssl.sh",
+  "url": "https://testssl.sh",
+  "lic": "oss",
+  "plat": [
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يفحص إعدادات TLS والشهادات في أي خادم ويكشف الضعيف منها.",
+  "who": "مدير خادم",
+  "best": "فحص HTTPS وشهادات الخادم",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "observatory",
+  "cat": "web",
+  "name": "MDN HTTP Observatory",
+  "url": "https://developer.mozilla.org/en-US/observatory",
+  "lic": "free",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "يفحص ترويسات الأمان في موقعك ويعطيك درجة وتوصيات.",
+  "who": "مطور ويب",
+  "best": "أسهل فحص لترويسات الأمان",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "ssllabs",
+  "cat": "web",
+  "name": "Qualys SSL Labs",
+  "url": "https://www.ssllabs.com/ssltest/",
+  "lic": "free",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "يختبر إعداد HTTPS على موقعك ويقيّمه من A إلى F.",
+  "who": "مدير موقع",
+  "best": "أشهر تقييم لإعدادات SSL",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "nuclei",
+  "cat": "vuln",
+  "name": "Nuclei",
+  "url": "https://github.com/projectdiscovery/nuclei",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يفحص أهدافك بقوالب جاهزة لآلاف الثغرات المعروفة.",
+  "who": "مختبر اختراق، فريق أمن",
+  "best": "قوالب ثغرات يحدثها المجتمع",
+  "status": "active",
+  "updated": "2026-12-04"
+ },
+ {
+  "id": "openvas",
+  "cat": "vuln",
+  "name": "OpenVAS (Greenbone)",
+  "url": "https://github.com/greenbone/openvas-scanner",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "ماسح ثغرات شامل للخوادم والشبكات بقاعدة ثغرات محدثة.",
+  "who": "مدير أنظمة",
+  "best": "أشهر ماسح ثغرات مجاني للشبكات",
+  "status": "active",
+  "updated": "2026-12-01"
+ },
+ {
+  "id": "trivy",
+  "cat": "vuln",
+  "name": "Trivy",
+  "url": "https://trivy.dev",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يفحص الحاويات والكود والملفات بحثاً عن ثغرات ومفاتيح مكشوفة.",
+  "who": "مطور، DevOps",
+  "best": "أسهل فحص لحاويات Docker",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "grype",
+  "cat": "vuln",
+  "name": "Grype",
+  "url": "https://github.com/anchore/grype",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يفحص الصور والمجلدات بحثاً عن مكتبات بها ثغرات.",
+  "who": "مطور",
+  "best": "فحص تبعيات سريع",
+  "status": "active",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "osvscanner",
+  "cat": "vuln",
+  "name": "OSV-Scanner",
+  "url": "https://github.com/google/osv-scanner",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يقارن مكتبات مشروعك بقاعدة ثغرات OSV.",
+  "who": "مطور",
+  "best": "فحص تبعيات المشروع",
+  "status": "active",
+  "updated": "2026-12-04"
+ },
+ {
+  "id": "semgrep",
+  "cat": "vuln",
+  "name": "Semgrep CE",
+  "url": "https://semgrep.dev",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يفحص الكود بقواعد لاكتشاف الأخطاء الأمنية قبل النشر.",
+  "who": "مطور",
+  "best": "فحص كود ثابت بقواعد سهلة الكتابة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "dependency-check",
+  "cat": "vuln",
+  "name": "OWASP Dependency-Check",
+  "url": "https://owasp.org/www-project-dependency-check/",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يفحص مكتبات مشروعك بحثاً عن ثغرات معروفة.",
+  "who": "مطور جافا ودوت نت",
+  "best": "فحص تبعيات مجاني",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "metasploit",
+  "cat": "vuln",
+  "name": "Metasploit Framework",
+  "url": "https://github.com/rapid7/metasploit-framework",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "إطار لاختبار الاختراق فيه مئات الاستغلالات للتحقق من ثغرات في أنظمتك.",
+  "who": "مختبر اختراق",
+  "best": "أكبر مكتبة استغلالات جاهزة للاختبار المرخّص",
+  "status": "active",
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "autopsy",
+  "cat": "forensics",
+  "name": "Autopsy",
+  "url": "https://www.autopsy.com",
+  "lic": "oss",
+  "plat": [
+   "w"
+  ],
+  "level": "b",
+  "desc": "واجهة رسومية لتحليل أقراص الأجهزة واسترجاع الملفات المحذوفة.",
+  "who": "محقق جنائي رقمي",
+  "best": "أسهل أداة جنائية رسومية",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "sleuthkit",
+  "cat": "forensics",
+  "name": "The Sleuth Kit",
+  "url": "https://www.sleuthkit.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "أدوات سطر أوامر لتحليل أنظمة الملفات في صور الأقراص.",
+  "who": "محقق جنائي رقمي",
+  "best": "الأساس الذي يقوم عليه Autopsy",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "volatility",
+  "cat": "forensics",
+  "name": "Volatility 3",
+  "url": "https://github.com/volatilityfoundation/volatility3",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يحلل لقطات الذاكرة العشوائية لكشف العمليات والبرمجيات الخبيثة.",
+  "who": "محلل استجابة للحوادث",
+  "best": "المعيار في تحليل الذاكرة",
+  "status": "active",
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "velociraptor",
+  "cat": "forensics",
+  "name": "Velociraptor",
+  "url": "https://docs.velociraptor.app",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l"
+  ],
+  "level": "s",
+  "desc": "يجمع أدلة وبيانات جنائية من أجهزة كثيرة بشكل مركزي.",
+  "who": "فريق استجابة للحوادث",
+  "best": "جمع الأدلة عن بعد على نطاق واسع",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "ghidra",
+  "cat": "forensics",
+  "name": "Ghidra",
+  "url": "https://github.com/NationalSecurityAgency/ghidra",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "s",
+  "desc": "أداة هندسة عكسية تفكك البرامج وتعرض الشيفرة.",
+  "who": "محلل برمجيات خبيثة",
+  "best": "هندسة عكسية مجانية قوية",
+  "status": "active",
+  "updated": "2026-12-01"
+ },
+ {
+  "id": "capev2",
+  "cat": "forensics",
+  "name": "CAPEv2",
+  "url": "https://github.com/kevoreilly/CAPEv2",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "صندوق رمل يشغل الملف المشبوه في بيئة معزولة ويسجل سلوكه.",
+  "who": "محلل برمجيات خبيثة",
+  "best": "تحليل سلوكي آلي للملفات",
+  "status": "active",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "remnux",
+  "cat": "forensics",
+  "name": "REMnux",
+  "url": "https://remnux.org",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "t",
+  "desc": "توزيعة لينكس جاهزة بأدوات تحليل البرمجيات الخبيثة.",
+  "who": "محلل برمجيات خبيثة",
+  "best": "بيئة جاهزة للتحليل",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "cyberchef",
+  "cat": "forensics",
+  "name": "CyberChef",
+  "url": "https://gchq.github.io/CyberChef/",
+  "lic": "oss",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "سكين سويسري على الويب لفك الترميز والتشفير وتحليل البيانات.",
+  "who": "محلل أمن، متعلم",
+  "best": "يعمل داخل المتصفح بلا تثبيت",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "exiftool",
+  "cat": "forensics",
+  "name": "ExifTool",
+  "url": "https://exiftool.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يقرأ بيانات الصور والملفات الوصفية مثل الموقع والجهاز.",
+  "who": "محقق، صحفي",
+  "best": "استخراج البيانات الوصفية",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "binwalk",
+  "cat": "forensics",
+  "name": "Binwalk",
+  "url": "https://github.com/ReFirmLabs/binwalk",
+  "lic": "oss",
+  "plat": [
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يحلل ملفات البرامج الثابتة ويستخرج ما بداخلها.",
+  "who": "باحث أجهزة",
+  "best": "تحليل firmware",
+  "status": "active",
+  "updated": "2026-08-11"
+ },
+ {
+  "id": "theharvester",
+  "cat": "osint",
+  "name": "theHarvester",
+  "url": "https://github.com/laramies/theHarvester",
+  "lic": "oss",
+  "plat": [
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يجمع بريداً ونطاقات فرعية عامة عن شركة من مصادر مفتوحة.",
+  "who": "مختبر اختراق",
+  "best": "جمع معلومات أولي عن هدف مرخّص",
+  "status": "active",
+  "updated": "2026-12-04"
+ },
+ {
+  "id": "spiderfoot",
+  "cat": "osint",
+  "name": "SpiderFoot",
+  "url": "https://github.com/smicallef/spiderfoot",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l"
+  ],
+  "level": "t",
+  "desc": "يجمع معلومات عامة عن نطاق أو بريد أو اسم من عشرات المصادر.",
+  "who": "محلل استخبارات مفتوحة",
+  "best": "أتمتة جمع OSINT",
+  "status": "stale",
+  "updated": "2023-11-05"
+ },
+ {
+  "id": "recon-ng",
+  "cat": "osint",
+  "name": "Recon-ng",
+  "url": "https://github.com/lanmaster53/recon-ng",
+  "lic": "oss",
+  "plat": [
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "إطار استطلاع بوحدات شبيه بـ Metasploit للمعلومات العامة.",
+  "who": "مختبر اختراق",
+  "best": "استطلاع منظم بوحدات",
+  "status": "active",
+  "updated": "2026-10-05"
+ },
+ {
+  "id": "sherlock",
+  "cat": "osint",
+  "name": "Sherlock",
+  "url": "https://github.com/sherlock-project/sherlock",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يبحث عن اسم مستخدم عبر مئات مواقع التواصل.",
+  "who": "باحث OSINT",
+  "best": "تتبع الحسابات بنفس الاسم",
+  "status": "active",
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "amass",
+  "cat": "osint",
+  "name": "OWASP Amass",
+  "url": "https://github.com/owasp-amass/amass",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يرسم خريطة أصول الشركة على الإنترنت من نطاقات فرعية وغيرها.",
+  "who": "فريق أمن",
+  "best": "أفضل اكتشاف للنطاقات الفرعية",
+  "status": "active",
+  "updated": "2026-10-25"
+ },
+ {
+  "id": "osintframework",
+  "cat": "osint",
+  "name": "OSINT Framework",
+  "url": "https://osintframework.com",
+  "lic": "free",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "دليل مصنف لمئات أدوات ومصادر المعلومات المفتوحة.",
+  "who": "باحث، صحفي",
+  "best": "نقطة بداية لإيجاد الأداة المناسبة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "virustotal",
+  "cat": "osint",
+  "name": "VirusTotal",
+  "url": "https://www.virustotal.com",
+  "lic": "tier",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "يفحص ملفاً أو رابطاً بعشرات محركات مكافحة الفيروسات. الاستخدام المجاني محدود ولا ترفع ملفات سرية.",
+  "who": "أي مستخدم",
+  "best": "رأي ثانٍ سريع في ملف مشبوه",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "urlscan",
+  "cat": "osint",
+  "name": "urlscan.io",
+  "url": "https://urlscan.io",
+  "lic": "tier",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "يزور رابطاً في بيئة معزولة ويعرض صورة الصفحة وما تحمله. الاستخدام المجاني محدود.",
+  "who": "محلل تصيد",
+  "best": "فحص رابط مشبوه دون فتحه",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "mobsf",
+  "cat": "mobile",
+  "name": "MobSF",
+  "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يفحص تطبيقات أندرويد وiOS بحثاً عن ضعف أمني دون تشغيلها.",
+  "who": "مطور موبايل، مختبر",
+  "best": "فحص تطبيق موبايل آلياً",
+  "status": "active",
+  "updated": "2026-11-18"
+ },
+ {
+  "id": "frida",
+  "cat": "mobile",
+  "name": "Frida",
+  "url": "https://frida.re",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m",
+   "a"
+  ],
+  "level": "s",
+  "desc": "يحقن شيفرة في تطبيق يعمل لمراقبة سلوكه وتعديله.",
+  "who": "باحث أمن موبايل",
+  "best": "فحص ديناميكي للتطبيقات",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "objection",
+  "cat": "mobile",
+  "name": "Objection",
+  "url": "https://github.com/sensepost/objection",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يفحص تطبيقات الموبايل أثناء تشغيلها فوق Frida دون تعقيد.",
+  "who": "مختبر اختراق موبايل",
+  "best": "أسهل بوابة لـ Frida",
+  "status": "active",
+  "updated": "2026-10-27"
+ },
+ {
+  "id": "jadx",
+  "cat": "mobile",
+  "name": "jadx",
+  "url": "https://github.com/skylot/jadx",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يحوّل ملف APK إلى شيفرة جافا مقروءة.",
+  "who": "محلل تطبيقات أندرويد",
+  "best": "قراءة كود APK",
+  "status": "active",
+  "updated": "2026-11-25"
+ },
+ {
+  "id": "apktool",
+  "cat": "mobile",
+  "name": "Apktool",
+  "url": "https://apktool.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يفكك تطبيقات أندرويد ويعيد بناءها لفحص مواردها.",
+  "who": "محلل تطبيقات",
+  "best": "تفكيك وإعادة بناء APK",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "exodus",
+  "cat": "mobile",
+  "name": "Exodus Privacy",
+  "url": "https://exodus-privacy.eu.org",
+  "lic": "free",
+  "plat": [
+   "web",
+   "a"
+  ],
+  "level": "b",
+  "desc": "يعرض أي أدوات تتبع وصلاحيات داخل تطبيقات أندرويد.",
+  "who": "أي مستخدم",
+  "best": "معرفة من يتتبعك داخل التطبيق",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "netguard",
+  "cat": "mobile",
+  "name": "NetGuard",
+  "url": "https://github.com/M66B/NetGuard",
+  "lic": "oss",
+  "plat": [
+   "a"
+  ],
+  "level": "b",
+  "desc": "جدار ناري على أندرويد يمنع تطبيقات معينة من استخدام الإنترنت.",
+  "who": "مستخدم أندرويد",
+  "best": "التحكم في اتصال كل تطبيق",
+  "status": "active",
+  "updated": "2026-08-01"
+ },
+ {
+  "id": "gophish",
+  "cat": "phish",
+  "name": "Gophish",
+  "url": "https://getgophish.com",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "s",
+  "desc": "يرسل رسائل تصيد تجريبية لموظفيك لتدريبهم، بموافقة مؤسستك فقط.",
+  "who": "مسؤول أمن في شركة",
+  "best": "محاكاة تصيد للتدريب",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "spamassassin",
+  "cat": "phish",
+  "name": "Apache SpamAssassin",
+  "url": "https://spamassassin.apache.org",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "مرشح بريد مزعج وتصيد على الخادم بقواعد قابلة للتعديل.",
+  "who": "مدير بريد",
+  "best": "ترشيح البريد على الخادم",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "rspamd",
+  "cat": "phish",
+  "name": "Rspamd",
+  "url": "https://rspamd.com",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "مرشح بريد سريع يتحقق من SPF وDKIM وDMARC ويكشف الرسائل المزعجة.",
+  "who": "مدير بريد",
+  "best": "ترشيح حديث وسريع",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "parsedmarc",
+  "cat": "phish",
+  "name": "parsedmarc",
+  "url": "https://github.com/domainaware/parsedmarc",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "t",
+  "desc": "يقرأ تقارير DMARC ويحولها إلى بيانات يسهل تتبعها.",
+  "who": "مدير نطاق",
+  "best": "مراقبة من يرسل باسم نطاقك",
+  "status": "active",
+  "updated": "2026-11-30"
+ },
+ {
+  "id": "mxtoolbox",
+  "cat": "phish",
+  "name": "MxToolbox",
+  "url": "https://mxtoolbox.com",
+  "lic": "tier",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "يفحص سجلات البريد SPF وDKIM وDMARC ويكشف أخطاء الإعداد. أغلب الفحوص مجانية.",
+  "who": "مدير نطاق",
+  "best": "فحص إعداد البريد",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "ublock",
+  "cat": "phish",
+  "name": "uBlock Origin",
+  "url": "https://github.com/gorhill/uBlock",
+  "lic": "oss",
+  "plat": [
+   "w"
+  ],
+  "level": "b",
+  "desc": "إضافة متصفح تحجب الإعلانات ونطاقات البرمجيات الخبيثة المعروفة.",
+  "who": "أي مستخدم",
+  "best": "حماية خفيفة أثناء التصفح",
+  "status": "active",
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "restic",
+  "cat": "backup",
+  "name": "restic",
+  "url": "https://restic.net",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "نسخ احتياطي مشفر ومضغوط إلى قرص أو سحابة.",
+  "who": "مدير أنظمة، مطور",
+  "best": "نسخ مشفر بسيط وسريع",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "borg",
+  "cat": "backup",
+  "name": "BorgBackup",
+  "url": "https://www.borgbackup.org",
+  "lic": "oss",
+  "plat": [
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "نسخ احتياطي بتقليل التكرار والتشفير لخوادم لينكس.",
+  "who": "مدير لينكس",
+  "best": "نسخ يوفر المساحة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "duplicati",
+  "cat": "backup",
+  "name": "Duplicati",
+  "url": "https://duplicati.com",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "b",
+  "desc": "نسخ احتياطي مشفر بواجهة ويب إلى سحابات كثيرة.",
+  "who": "مستخدم عادي",
+  "best": "أسهل نسخ مشفر للسحابة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "kopia",
+  "cat": "backup",
+  "name": "Kopia",
+  "url": "https://kopia.io",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "b",
+  "desc": "نسخ احتياطي سريع بواجهة رسومية وسطر أوامر.",
+  "who": "مستخدم متقدم",
+  "best": "نسخ سريع بواجهة رسومية",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "rclone",
+  "cat": "backup",
+  "name": "rclone",
+  "url": "https://rclone.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "ينسخ ويزامن الملفات إلى عشرات خدمات التخزين السحابي.",
+  "who": "مدير أنظمة",
+  "best": "الربط بين خدمات التخزين",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "syncthing",
+  "cat": "backup",
+  "name": "Syncthing",
+  "url": "https://syncthing.net",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m",
+   "a"
+  ],
+  "level": "b",
+  "desc": "يزامن الملفات بين أجهزتك مباشرة دون خادم وسيط.",
+  "who": "مستخدم عادي",
+  "best": "مزامنة خاصة بلا سحابة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "urbackup",
+  "cat": "backup",
+  "name": "UrBackup",
+  "url": "https://www.urbackup.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l"
+  ],
+  "level": "s",
+  "desc": "خادم نسخ احتياطي لأجهزة الشركة الصغيرة مع استرجاع كامل.",
+  "who": "شركة صغيرة",
+  "best": "نسخ مركزي لعدة أجهزة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "clonezilla",
+  "cat": "backup",
+  "name": "Clonezilla",
+  "url": "https://clonezilla.org",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "t",
+  "desc": "ينسخ القرص كاملاً إلى صورة ويعيدها عند الحاجة.",
+  "who": "فني صيانة",
+  "best": "نسخ صورة القرص",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "lynis",
+  "cat": "harden",
+  "name": "Lynis",
+  "url": "https://cisofy.com/lynis/",
+  "lic": "oss",
+  "plat": [
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يدقق إعدادات لينكس ويعطي توصيات لتقوية النظام. النسخة المجانية محدودة الميزات.",
+  "who": "مدير لينكس",
+  "best": "تدقيق أمني سريع للخادم",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "openscap",
+  "cat": "harden",
+  "name": "OpenSCAP",
+  "url": "https://www.open-scap.org",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "يفحص إعدادات الأنظمة مقابل معايير مثل CIS وSTIG.",
+  "who": "مدير أنظمة",
+  "best": "فحص الامتثال لمعايير معروفة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "cisbenchmarks",
+  "cat": "harden",
+  "name": "CIS Benchmarks",
+  "url": "https://www.cisecurity.org/cis-benchmarks",
+  "lic": "free",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "أدلة إعدادات آمنة لأنظمة وتطبيقات كثيرة، تحميلها مجاني بعد التسجيل.",
+  "who": "مدير أنظمة",
+  "best": "أدلة تقوية معتمدة عالمياً",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "hardeningkitty",
+  "cat": "harden",
+  "name": "HardeningKitty",
+  "url": "https://github.com/scipag/HardeningKitty",
+  "lic": "oss",
+  "plat": [
+   "w"
+  ],
+  "level": "t",
+  "desc": "يفحص إعدادات ويندوز مقابل قوائم تقوية ويطبقها.",
+  "who": "مدير ويندوز",
+  "best": "تدقيق وتقوية ويندوز بـ PowerShell",
+  "status": "active",
+  "updated": "2026-07-21"
+ },
+ {
+  "id": "devsec",
+  "cat": "harden",
+  "name": "DevSec Hardening",
+  "url": "https://github.com/dev-sec/ansible-collection-hardening",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "أدوار Ansible تطبق تقوية جاهزة على لينكس وSSH وnginx.",
+  "who": "مدير أنظمة",
+  "best": "تقوية مؤتمتة بالكود",
+  "status": "active",
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "prowler",
+  "cat": "harden",
+  "name": "Prowler",
+  "url": "https://github.com/prowler-cloud/prowler",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يدقق حسابات AWS وAzure وGCP مقابل أفضل الممارسات.",
+  "who": "مسؤول سحابة",
+  "best": "تدقيق أمان السحابة",
+  "status": "active",
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "scoutsuite",
+  "cat": "harden",
+  "name": "ScoutSuite",
+  "url": "https://github.com/nccgroup/ScoutSuite",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "t",
+  "desc": "يدقق إعدادات حسابات السحابة المتعددة ويعرض التقرير في صفحة.",
+  "who": "مسؤول سحابة",
+  "best": "تقرير سحابي متعدد المزودين",
+  "status": "stale",
+  "updated": "2024-05-10"
+ },
+ {
+  "id": "dockerbench",
+  "cat": "harden",
+  "name": "Docker Bench for Security",
+  "url": "https://github.com/docker/docker-bench-security",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "t",
+  "desc": "سكربت يفحص إعداد Docker مقابل توصيات CIS.",
+  "who": "مدير Docker",
+  "best": "فحص أمان Docker",
+  "status": "active",
+  "updated": "2026-06-04"
+ },
+ {
+  "id": "kubebench",
+  "cat": "harden",
+  "name": "kube-bench",
+  "url": "https://github.com/aquasecurity/kube-bench",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "s",
+  "desc": "يفحص عنقود Kubernetes مقابل معيار CIS.",
+  "who": "مدير Kubernetes",
+  "best": "فحص أمان Kubernetes",
+  "status": "active",
+  "updated": "2026-11-30"
+ },
+ {
+  "id": "nistcsf",
+  "cat": "harden",
+  "name": "NIST Cybersecurity Framework",
+  "url": "https://www.nist.gov/cyberframework",
+  "lic": "free",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "إطار عمل مجاني لتنظيم برنامج أمن المعلومات في أي مؤسسة. وثيقة وليست أداة.",
+  "who": "مدير مؤسسة",
+  "best": "قائمة منظمة لما يجب تغطيته",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "owasptop10",
+  "cat": "learn",
+  "name": "OWASP Top 10",
+  "url": "https://owasp.org/www-project-top-ten/",
+  "lic": "free",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "قائمة أخطر عشرة أنواع ثغرات في تطبيقات الويب بشرح كل نوع.",
+  "who": "مطور ويب",
+  "best": "أول مرجع لأمن الويب",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "attack",
+  "cat": "learn",
+  "name": "MITRE ATT&CK",
+  "url": "https://attack.mitre.org",
+  "lic": "free",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "قاعدة معرفة بأساليب المهاجمين الحقيقية مرتبة بمراحل الهجوم.",
+  "who": "محلل أمن",
+  "best": "لغة مشتركة لوصف الهجمات",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "juiceshop",
+  "cat": "learn",
+  "name": "OWASP Juice Shop",
+  "url": "https://owasp.org/www-project-juice-shop/",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l",
+   "m"
+  ],
+  "level": "b",
+  "desc": "متجر ويب فيه ثغرات مقصودة لتتدرب على اكتشافها قانونياً.",
+  "who": "متعلم",
+  "best": "أفضل تطبيق تدريب على ثغرات الويب",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "dvwa",
+  "cat": "learn",
+  "name": "DVWA",
+  "url": "https://github.com/digininja/DVWA",
+  "lic": "oss",
+  "plat": [
+   "l"
+  ],
+  "level": "b",
+  "desc": "تطبيق ويب ضعيف عمداً للتدرب على الثغرات الشائعة في بيئتك.",
+  "who": "متعلم",
+  "best": "تدريب ثغرات الويب الأساسية",
+  "status": "active",
+  "updated": "2026-11-17"
+ },
+ {
+  "id": "wsa",
+  "cat": "learn",
+  "name": "PortSwigger Web Security Academy",
+  "url": "https://portswigger.net/web-security",
+  "lic": "free",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "دروس ومعامل مجانية عن ثغرات الويب من مطوري Burp.",
+  "who": "متعلم",
+  "best": "أفضل منهج مجاني لأمن الويب",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "tryhackme",
+  "cat": "learn",
+  "name": "TryHackMe",
+  "url": "https://tryhackme.com",
+  "lic": "tier",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "معامل وتعلم موجه عبر المتصفح، بعضها مجاني والبقية باشتراك.",
+  "who": "مبتدئ",
+  "best": "أسهل مسار لتعلم الاختراق للمبتدئ",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "overthewire",
+  "cat": "learn",
+  "name": "OverTheWire",
+  "url": "https://overthewire.org/wargames/",
+  "lic": "free",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "ألعاب تعليمية تبدأ بسطر الأوامر وتتدرج في الصعوبة.",
+  "who": "مبتدئ",
+  "best": "تعلم لينكس والأمن بالتجربة",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "picoctf",
+  "cat": "learn",
+  "name": "picoCTF",
+  "url": "https://picoctf.org",
+  "lic": "free",
+  "plat": [
+   "web"
+  ],
+  "level": "b",
+  "desc": "منصة مسابقات CTF تعليمية مجانية بتحديات متدرجة.",
+  "who": "طالب",
+  "best": "تحديات مجانية للمبتدئين",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "cyberdefenders",
+  "cat": "learn",
+  "name": "CyberDefenders",
+  "url": "https://cyberdefenders.org",
+  "lic": "tier",
+  "plat": [
+   "web"
+  ],
+  "level": "s",
+  "desc": "تحديات للمدافعين مثل تحليل السجلات والذاكرة، أغلبها مجاني.",
+  "who": "محلل أمن مبتدئ",
+  "best": "تدريب الجانب الدفاعي",
+  "status": "",
+  "updated": ""
+ },
+ {
+  "id": "kali",
+  "cat": "learn",
+  "name": "Kali Linux",
+  "url": "https://www.kali.org",
+  "lic": "oss",
+  "plat": [
+   "w",
+   "l"
+  ],
+  "level": "t",
+  "desc": "توزيعة لينكس بمئات أدوات الأمن مثبتة. للاستخدام على أنظمتك أو بإذن فقط.",
+  "who": "متعلم، مختبر اختراق",
+  "best": "بيئة جاهزة للاختبار",
+  "status": "",
+  "updated": ""
+ }
+]
