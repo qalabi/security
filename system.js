@@ -17,5 +17,6 @@ Promise.all([fetch('data/system.json').then(function(r){return r.json()}),fetch(
     var h=el('div');h.appendChild(el('h4',null,'متى تحتاج مختصاً'));h.appendChild(el('p',null,s.hire));b.appendChild(h);
     d.appendChild(b);box.appendChild(d);
   });
+  var m=/^#stage-(.+)$/.exec(location.hash);if(m){var e=document.getElementById('stage-'+m[1]);if(e){e.open=true;e.scrollIntoView()}}
 }).catch(function(){document.getElementById('err').hidden=false});
 })();
